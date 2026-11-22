@@ -47,33 +47,23 @@ Note: The raw CSV files are not included in this repository because the source d
 
 🔄 Project Workflow
 Raw CSV Data
-
       ↓
 Data Ingestion
-
       ↓
 SQLite Database
-
       ↓
 SQL Aggregation & Joins
-
       ↓
 Vendor-Brand Summary Dataset
-
       ↓
 Data Cleaning
-
       ↓
 Exploratory Data Analysis
-
       ↓
 Feature Engineering
-
       ↓
 Statistical Analysis
-
       ↓
 Business Insights
-
       ↓
 Power BI Dashboard
