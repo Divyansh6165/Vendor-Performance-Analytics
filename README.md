@@ -1,69 +1,51 @@
-# Vendor-Performance-Analytics
-Vendor-Performance-Procurement-Analysis
-📌 Project Overview
-This project is an end-to-end Data Analytics solution designed to evaluate vendor performance, purchasing efficiency, sales contribution, inventory movement, and profitability.
+# Procurement & Inventory Analytics
 
-The analysis combines Python, SQL, SQLite, Pandas, NumPy, Seaborn, SciPy, Excel, and Power BI to transform raw procurement, sales, inventory, pricing, and vendor invoice data into actionable business insights.
+## 📌 Project Overview
 
-The primary objective was to answer:
+An end-to-end data analytics project focused on evaluating procurement efficiency, vendor performance, sales contribution, inventory movement, and product profitability.
 
-Which vendors and products are driving sales and profitability, where is procurement risk concentrated, and where is working capital being locked in inventory?
+The project integrates Python, SQL, SQLite, Pandas, NumPy, Seaborn, SciPy, Excel, and Power BI to process procurement, sales, inventory, pricing, and vendor invoice data and derive insights for business decision-making.
 
-🎯 Business Objectives
-The project focuses on the following business questions:
+The analysis explores three key business areas:
 
-Which vendors generate the highest sales?
-Which brands contribute the most revenue?
-How concentrated is procurement across vendors?
-Does bulk purchasing reduce unit purchase prices?
-Which vendors have low inventory turnover?
-How much capital is tied up in unsold inventory?
-Which low-sales products have relatively high margins?
-Are profit margins significantly different between high-sales and low-sales groups?
-Which areas should management prioritize for cost and inventory optimization?
-🛠️ Tech Stack
-Tool	Purpose
-Python	Data cleaning, EDA, feature engineering and statistical analysis
-Pandas	Data manipulation and aggregation
-NumPy	Numerical calculations
-Seaborn / Matplotlib	Data visualization
-SciPy	Statistical hypothesis testing
-SQL	Data aggregation and transformation
-SQLite	Data storage and querying
-Power BI	Interactive dashboard and business reporting
-Excel	Supporting analysis and data review
-📊 Dataset
-The project uses six datasets covering different parts of the business:
+- **Procurement Efficiency:** Understanding vendor contribution, purchasing patterns, and procurement concentration.
+- **Inventory Management:** Evaluating inventory movement, turnover, and capital tied up in unsold stock.
+- **Sales & Profitability:** Examining sales contribution, product performance, and profit margins.
 
-begin_inventory.csv – Opening inventory data
-end_inventory.csv – Closing inventory data
-purchases.csv – Vendor purchase transactions
-purchase_prices.csv – Product pricing and volume information
-sales.csv – Sales transactions
-vendor_invoice.csv – Vendor invoice and freight information
-The datasets were consolidated into an analytical Vendor + Brand level dataset containing 10,692 records.
+## 🎯 Business Objectives
 
-Note: The raw CSV files are not included in this repository because the source data is very large and should not be unnecessarily committed to GitHub.
+The analysis addresses the following business questions:
 
-🔄 Project Workflow
-Raw CSV Data
-      ↓
-Data Ingestion
-      ↓
-SQLite Database
-      ↓
-SQL Aggregation & Joins
-      ↓
-Vendor-Brand Summary Dataset
-      ↓
-Data Cleaning
-      ↓
-Exploratory Data Analysis
-      ↓
-Feature Engineering
-      ↓
-Statistical Analysis
-      ↓
-Business Insights
-      ↓
-Power BI Dashboard
+1. Which vendors contribute the most to overall sales?
+2. Which brands generate the highest revenue?
+3. How is procurement distributed across vendors, and where are dependencies concentrated?
+4. Does bulk purchasing result in lower unit purchase prices?
+5. Which products and vendors are associated with low inventory turnover?
+6. How much working capital is tied up in unsold inventory?
+7. Which low-sales products generate relatively higher profit margins?
+8. Are profit margins significantly different between high-sales and low-sales product groups?
+9. Which areas offer opportunities for procurement cost and inventory optimization?
+
+## 🛠️ Technology Stack
+
+| Technology | Application |
+|---|---|
+| Python | Data cleaning, exploratory data analysis, and feature engineering |
+| Pandas | Data manipulation and aggregation |
+| NumPy | Numerical computations |
+| SQL | Data transformation, joins, and aggregation |
+| SQLite | Database storage and querying |
+| Seaborn & Matplotlib | Exploratory data visualization |
+| SciPy | Statistical analysis and hypothesis testing |
+| Excel | Supporting data analysis and review |
+| Power BI | Interactive dashboards and business reporting |
+
+## 📊 Dataset
+
+The analysis uses six datasets covering different aspects of procurement, sales, inventory, pricing, and vendor transactions.
+
+| Dataset | Description |
+|---|---|
+| `begin_inventory.csv` | Opening inventory records |
+| `end_inventory.csv` | Closing inventory records |
+| `purchases.csv
